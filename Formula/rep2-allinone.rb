@@ -1,29 +1,29 @@
 class Rep2Allinone < Formula
   desc "p2-php + Caddy + PHP-FPM all-in-one package"
   homepage "https://github.com/fukumen/p2-php"
-  version "202611251659"
+  version "202612110039"
 
   keg_only "rep2-allinone用のstatic-phpがバンドルされているためです"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/fukumen/p2-php/releases/download/latest/rep2-allinone-202611251659-php8.5.13-caddy2.11.9-macos-arm64.tar.gz"
-      sha256 "dddda7062926a19fd6f31ad9d42e33f98df90391063236bf6cfa1211fdf890a9"
+      url "https://github.com/fukumen/p2-php/releases/download/latest/rep2-allinone-202612110039-php8.5.13-caddy2.11.9-macos-arm64.tar.gz"
+      sha256 "7013fb3cfb3bc0e806c6a63fdd5c93165ebfe4fa41bf877e8b4988b9867fdcb4"
     else
-      url "https://github.com/fukumen/p2-php/releases/download/latest/rep2-allinone-202611251659-php8.5.13-caddy2.11.9-macos-x86_64.tar.gz"
-      sha256 "1c61acfa4766c96678329e9ceeb8c221f7a3dce892bc50165b2db0b9ff9584b0"
+      url "https://github.com/fukumen/p2-php/releases/download/latest/rep2-allinone-202612110039-php8.5.13-caddy2.11.9-macos-x86_64.tar.gz"
+      sha256 "433a3027f49c0c4f0a39fd16bb5a10e65a1768a358558a8363470d2053e283b6"
     end
   end
 
   BUILD_INFO_TEMPLATE = <<~INFO
 VER_REPO_TYPE=rep2-allinone
-VER_REPO_HASH=bb2e45b
-VER_REPO_LOG=MjAyNi0xMS0yNSAxNjo1OSBDb21wb3NlcuOCkjIuMTEuM+OBq+abtOaWsAo=
-VER_RUN_ID=45573849404
-VER_RUN_NUMBER=28
+VER_REPO_HASH=d506b63
+VER_REPO_LOG=MjAyNi0xMi0xMSAwMDozOSBDb21wb3NlcuOCkjIuMTEuM+OBq+abtOaWsOOAgUFscGluZeOCkjMuMjXjgavmm7TmlrAK
+VER_RUN_ID=48583231178
+VER_RUN_NUMBER=29
 VER_PHP=8.5.13
 VER_CADDY=2.11.9
-VER_COMPOSER=2.11.3
+VER_COMPOSER=2.11.4
   INFO
 
   PHP_LOCAL_INI_TEMPLATE = <<~INI
